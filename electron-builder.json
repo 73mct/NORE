@@ -11,7 +11,7 @@
     "build/icon.png",
     "build/icon.ico"
   ],
-  "win": {
+   "win": {
     "icon": "build/icon.ico",
     "target": [
       {
@@ -22,24 +22,16 @@
         "target": "portable",
         "arch": ["x64"]
       }
-    ],
-    "artifactName": "${productName}-${version}-${arch}-${target}.${ext}"
+    ]
   },
   "nsis": {
+    "artifactName": "${productName}-${version}-${arch}-Setup.${ext}",
     "oneClick": false,
     "allowToChangeInstallationDirectory": true,
     "createDesktopShortcut": true,
     "createStartMenuShortcut": true,
     "shortcutName": "73"
   },
-  "mac": {
-    "icon": "build/icon.png",
-    "target": ["dmg", "zip"],
-    "category": "public.app-category.productivity"
+  "portable": {
+    "artifactName": "${productName}-${version}-${arch}-Portable.${ext}"
   },
-  "linux": {
-    "icon": "build/icon.png",
-    "target": ["AppImage"],
-    "category": "Office"
-  }
-}

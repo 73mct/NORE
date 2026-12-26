@@ -1,0 +1,34 @@
+{
+  "name": "73",
+  "private": true,
+  "version": "1.0.0",
+  "description": "73 — Obsidian glass visual trading notes board with floating desktop notes",
+  "type": "module",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview",
+    "electron:start": "npm run build && electron .",
+    "electron:win": "npm run build && electron-builder --win --x64",
+    "electron:mac": "npm run build && electron-builder --mac",
+    "electron:linux": "npm run build && electron-builder --linux"
+  },
+  "dependencies": {
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "electron": "^35.2.1",
+    "electron-builder": "^26.0.12",
+    "oxlint": "^1.98.0",
+    "typescript": "~7.1.2",
+    "vite": "^8.4.5"
+  }
+}
